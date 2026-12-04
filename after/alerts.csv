@@ -1,0 +1,2 @@
+alert_time,rule,account,client_host,ticket
+2026-05-14T19:22:06,service_account_login_from_unlisted_host,app_svc,ws-087.example.internal,SEC-2217

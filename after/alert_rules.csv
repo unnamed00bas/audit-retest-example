@@ -1,0 +1,2 @@
+rule,enabled,allowed_hosts,created
+service_account_login_from_unlisted_host,yes,app-01.example.internal;app-02.example.internal;bkp-01.example.internal;rpt-01.example.internal,2026-05-05

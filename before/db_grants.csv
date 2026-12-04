@@ -1,0 +1,9 @@
+grantee,grant_type,grant_name,object
+app_svc,role,db_admin,procurement
+app_svc,privilege,CREATE ROLE,procurement
+app_svc,privilege,SELECT/INSERT/UPDATE/DELETE,procurement.requests
+app_svc,privilege,SELECT/INSERT/UPDATE/DELETE,procurement.approvals
+app_svc,privilege,DROP,procurement.*
+report_svc,privilege,SELECT,procurement.requests
+report_svc,privilege,SELECT,procurement.approvals
+backup_svc,role,backup_operator,procurement
